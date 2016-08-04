@@ -3,3 +3,4 @@
 * ~~Ability to maintain focus of single select box after selection~~
 * ~~Improve accessibility~~
 * RTL support
+* Backwards tabbing (shift+tab)
